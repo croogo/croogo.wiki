@@ -15,13 +15,26 @@ h3. Manual installation
 
 * Extract the archive. Upload the content to your server.
 * Create a new MySQL database ('utf8_unicode_ci' collation), and use these two SQL dump files in given order:
-**  /app/config/sql/croogo.sql
-**  /app/config/sql/croogo_data.sql 
-* Rename /app/config/database.php.default to database.php and edit the details.
+  * app/config/sql/croogo.sql
+  * app/config/sql/croogo_data.sql
+* Rename:
+  * app/config/database.php.install to database.php, and edit the details.
+  * app/config/settings.yml.install to settings.yml
 * You can access your admin panel at http://your-site.com/admin. Login details below:
-** username: admin
-** password: password 
+  * username: admin
+  * password: password
+
+It is recommended that you install Croogo using the web based installer for security reasons.
+
 
 h2. Cloning from the repository
 
-Repository contains 'app' directory only. You need to upload CakePHP 1.3 related files yourself.
+Repository contains 'app' directory only. You need to upload CakePHP 1.3 related files yourself. The default directory structure of a working application is:
+
+* app/ (only content of this directory is available in the repository)
+* cake/
+* vendors/
+* .htaccess
+* index.php
+
+Download latest version of CakePHP from here: "http://github.com/cakephp/cakephp1x/downloads":http://github.com/cakephp/cakephp1x/downloads.
