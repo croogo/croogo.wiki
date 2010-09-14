@@ -39,3 +39,18 @@ You can take control of rendering node views by using these custom field keys:
 * @view@: for view template
 * @layout@: for layout
 * @theme@: for theme
+
+h2. Parameters for content types
+
+When you add or edit content types, you will notice a 'Params' field where you can enter parameters in this format:
+
+@my_param_key=value_here@
+@another_key=another_value@
+
+It is expected that one parameter is entered per line with a key/value pair using equal sign as a separator.
+
+h3. Supported parameter keys for content types
+
+* *nodes_per_page*: Pagination limit for nodes
+
+You are free to use more keys for parameters and they will be available in a nice formatted way by "ParamsBehavior":http://github.com/croogo/croogo/blob/master/models/behaviors/params.php.
