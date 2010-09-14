@@ -2,7 +2,7 @@ Menus are collection of links. For example, the main menu that contains links fo
 
 h2. Themes
 
-Themes come with predefined menus (can be found in "theme.xml":http://github.com/croogo/croogo/blob/master/webroot/theme.xml file). All menus with their links are then made available in views.
+Themes come with predefined menus (can be found in "theme.yml":http://github.com/croogo/croogo/blob/master/webroot/theme.yml file). All menus with their links are then made available in views.
 
 Default theme requires 'main' and 'footer' menu.
 
