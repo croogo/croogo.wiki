@@ -1,0 +1,41 @@
+In Croogo, every piece of content is called a node. For example, you have a blog post titled "Hello World", it is a node. But it is important to understand that the comments associated to that blog post are not nodes.
+
+h2. Content types
+
+By default, there are three content types:
+* Page: for pages
+* Blog: for blog posts
+* Node: unless you are sure of what content type to use
+
+If you think you require a new content type, you are able to create one from admin panel.
+
+h2. Taxonomy
+
+You are free to categorize your content in as many ways you want.
+
+h3. Vocabulary
+
+Vocabularies are collections of terms. For example, you have a list of categories (including Personal, Travel, News, etc) and we can call that list a vocabulary. And you can name that vocabulary 'Categories'. Same can be done for tags - a vocabulary named, 'Tags'.
+
+By default, Croogo has two vocabularies: Categories and Tags.
+
+h3. Term
+
+From above example: Personal, Travel and News are all terms. And they can be associated to nodes.
+
+h2. Custom fields
+
+When you create a new node, you will notice a 'Custom fields' tab. It allows you to enter extra information for your nodes which can be useful for themes.
+
+h3. Meta tags
+
+You can control meta tags for your nodes using custom fields. Use these keys:
+* @meta_keywords@: for keywords
+* @meta_description@: for description
+
+h3. Custom view, layout or theme for nodes
+
+You can take control of rendering node views by using these custom field keys:
+* @view@: for view template
+* @layout@: for layout
+* @theme@: for theme
