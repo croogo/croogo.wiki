@@ -6,6 +6,7 @@ h2. Getting started
 ** "Screenshots":http://wiki.github.com/croogo/croogo/screenshots
 * "Download":http://wiki.github.com/croogo/croogo/downloads
 * "Installation":http://wiki.github.com/croogo/croogo/installation
+* "Tips":http://wiki.github.com/croogo/croogo/tips
 * "Showcase":http://wiki.github.com/croogo/croogo/showcase
 
 h2. Using Croogo
