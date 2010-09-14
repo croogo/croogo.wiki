@@ -1,0 +1,6 @@
+"OpenSourceCMS":http://php.opensourcecms.com has a hosted demo of "Croogo 1.2":http://php.opensourcecms.com/scripts/details.php?scriptid=352&name=Croogo.
+
+* "Frontend":http://www.opensourcecms.com/demo/1/283/Croogo
+* "Admin Panel":http://www.opensourcecms.com/demo/2/283/Croogo
+** username: admin
+** password: demo123
