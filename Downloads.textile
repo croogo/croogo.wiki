@@ -1,17 +1,20 @@
 * "Downloads list":http://github.com/croogo/croogo/downloads
 * "Latest source code from repository":http://github.com/croogo/croogo/archives/master
 
-Plugins and themes mentioned below may not be compatible with latest v1.3 of Croogo.
-
 h2. Themes
 
-* "Simple":http://andrw.net/blog/new-croogo-for-download-theme-simple
+* "Minimal":http://fahad19.com/blog/minimal-theme
+* "Simple":http://andrw.net/blog/new-croogo-for-download-theme-simple (for Croogo 1.2.x only)
 
 h2. Plugins
+
+* "Social Bookmarks":http://fahad19.com/blog/social-bookmarks-plugin-for-croogo
+
+Plugins listed below may not compatible with Croogo 1.3.x
+
 * "Bye Wordpress":http://github.com/mcurry/bye_wordpress (shell only)
 * "Html Cache":http://github.com/mcurry/html_cache
 * "Sitemap":http://github.com/traedamatic/croogo_sitemap_plugin
-* "Social Bookmarks":http://fahad19.com/blog/social-bookmarks-plugin-for-croogo
 * "Tag Cloud":http://github.com/andruu/Croogo-Tagcloud-Plugin
 
 h2. Language packs
