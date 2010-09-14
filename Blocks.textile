@@ -2,7 +2,7 @@ Blocks are what you see in the sidebar ('right' region in default theme) as boxe
 
 h2. Themes
 
-Themes come with predefined regions (can be found in "theme.xml":http://github.com/croogo/croogo/blob/master/webroot/theme.xml file). All blocks for those regions are then made available in views.
+Themes come with predefined regions (can be found in "theme.yml":http://github.com/croogo/croogo/blob/master/webroot/theme.yml file). All blocks for those regions are then made available in views.
 
 Default theme supports only 'right' region.
 
