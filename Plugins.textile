@@ -1,4 +1,4 @@
-From "book.cakephp.org":http://book.cakephp.org/view/114/Plugins: CakePHP allows you to set up a combination of controllers, models, and views and release them as a packaged application plugin that others can use in their CakePHP applications.
+From "book.cakephp.org":http://book.cakephp.org/view/1111/Plugins: CakePHP allows you to set up a combination of controllers, models, and views and release them as a packaged application plugin that others can use in their CakePHP applications.
 
 You can find a list of plugins available for download "here":http://wiki.github.com/croogo/croogo/downloads.
 
@@ -18,7 +18,11 @@ After uploading your plugin, you need to activate it.
 
 h2. How to develop plugins
 
-It is recommended that you know the basic principles of plugin development in cakephp. "Read more about it here":http://book.cakephp.org/view/114/Plugins.
+It is recommended that you know the basic principles of plugin development in cakephp. "Read more about it here":http://book.cakephp.org/view/1111/Plugins.
+
+A plugin is identified by it’s unique alias. If you have your plugin under the directory app/plugins/@my_plugin@, then your plugin’s alias is @my_plugin@.
+
+A plugin.yml file is also required. You can see a sample file here: "plugin.yml":http://github.com/croogo/croogo/blob/master/plugins/example/webroot/plugin.yml.
 
 h3. Structure
 
@@ -33,6 +37,7 @@ h3. Structure
 *** helpers/
 **** my_plugin_hook.php
 ** webroot/
+*** plugin.yml
 *** css/
 *** img/
 *** js/
@@ -50,7 +55,7 @@ For example, you have a plugin named MyPlugin, the hook files will be placed lik
 * MyPluginHookComponent: /app/plugins/@my_plugin@/controllers/components/@my_plugin_hook.php@
 * MyPluginHookHelper: /app/plugins/@my_plugin@/views/helpers/@my_plugin_hook.php@
 
-Any component or helper file ending with '_hook.php' will be available for enabling/disabling in @Extensions > Hooks@ page.
+Any component or helper file ending with '_hook.php' will be available for activating/disactivating in @Extensions > Hooks@ page.
 
 h2. Component hook (callbacks)
 
@@ -81,6 +86,13 @@ The following callbacks will work once the hook has been activated:
 * *afterNodeBody*: Called after LayoutHelper::nodeBody().
 * *beforeNodeMoreInfo*: Called before LayoutHelper::nodeMoreInfo().
 * *afterNodeMoreInfo*: Called after LayoutHelper::nodeMoreInfo()
+
+including the basic callbacks for a helper:
+
+* *beforeRender*: Called before the view file is rendered.
+* *afterRender*: Called after the view file is rendered but before the layout has been rendered.
+* *beforeLayout*: Called before the layout is rendered.
+* *afterLayout*: Called after the layout has rendered.
 
 h2. How to package
 
