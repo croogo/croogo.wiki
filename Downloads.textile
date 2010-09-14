@@ -9,6 +9,8 @@ h2. Themes
 h2. Plugins
 
 * "Social Bookmarks":http://fahad19.com/blog/social-bookmarks-plugin-for-croogo
+* "Markitup":http://github.com/jacmoe/croogo_markitup
+* "Highlighter":http://github.com/jacmoe/croogo_highlighter
 
 Plugins listed below may not be compatible with Croogo 1.3.x
 
