@@ -32,7 +32,7 @@ h3. Structure
 *** my_plugin/
 *** helpers/
 **** my_plugin_hook.php
-** vendors/
+** webroot/
 *** css/
 *** img/
 *** js/
