@@ -1,3 +1,5 @@
+**There is going to be a few changes in plugin development from v1.3.2. Information below only applies to v1.3.1. To learn more about the next version, read the "migration guide":http://croogo.lighthouseapp.com/projects/32818/132-migration-guide.**
+
 From "book.cakephp.org":http://book.cakephp.org/view/1111/Plugins: CakePHP allows you to set up a combination of controllers, models, and views and release them as a packaged application plugin that others can use in their CakePHP applications.
 
 You can find a list of plugins available for download "here":http://wiki.github.com/croogo/croogo/downloads.
@@ -22,7 +24,7 @@ It is recommended that you know the basic principles of plugin development in ca
 
 A plugin is identified by it’s unique alias. If you have your plugin under the directory app/plugins/@my_plugin@, then your plugin’s alias is @my_plugin@.
 
-A plugin.yml file is also required. You can see a sample file here: "plugin.yml":http://github.com/croogo/croogo/blob/master/plugins/example/webroot/plugin.yml.
+A plugin.yml file is also required. You can see a sample file here: "plugin.yml":http://github.com/croogo/croogo/blob/v1.3.1/plugins/example/webroot/plugin.yml.
 
 h3. Structure
 
@@ -59,7 +61,7 @@ Any component or helper file ending with '_hook.php' will be available for activ
 
 h2. Component hook (callbacks)
 
-Component hooks can be used when your plugin requires access to Controllers. See an example "here":http://github.com/croogo/croogo/blob/master/plugins/example/controllers/components/example_hook.php.
+Component hooks can be used when your plugin requires access to Controllers. See an example "here":http://github.com/croogo/croogo/blob/v1.3.1/plugins/example/controllers/components/example_hook.php.
 
 * *onActivate*: Called after activating the hook from @Extensions > Hooks@ page.
 * *onDeactivate*: Called after deactivating the hook from @Extensions > Hooks@ page.
@@ -72,7 +74,7 @@ The following callbacks will work once the hook has been activated:
 
 h2. Helper hook (callbacks)
 
-Helper hooks can be used when your plugin requires to change the layout or even the content of a node before it is rendered. See an example "here":http://github.com/croogo/croogo/blob/master/plugins/example/views/helpers/example_hook.php.
+Helper hooks can be used when your plugin requires to change the layout or even the content of a node before it is rendered. See an example "here":http://github.com/croogo/croogo/blob/v1.3.1/plugins/example/views/helpers/example_hook.php.
 
 * *onActivate*: Called after activating the hook from @Extensions > Hooks@ page.
 * *onDeactivate*: Called after deactivating the hook from @Extensions > Hooks@ page.
