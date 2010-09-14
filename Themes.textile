@@ -29,6 +29,9 @@ For example, you have a theme with alias @my_theme@. All your files should be pl
 * app/views/themed/@my_theme@/
 ** layouts/
 *** default.ctp
+** nodes/
+*** view.ctp
+*** ...
 ** helpers/
 *** custom.php
 ** webroot/
@@ -40,13 +43,43 @@ For example, you have a theme with alias @my_theme@. All your files should be pl
 *** img/
 **** screenshot.png
 
-It is absolutely fine if you do not want to create view files for your theme. If app/views/themed/@my_theme@/nodes/view.ctp is not found, CakePHP will try to locate app/views/nodes/view.ctp.
-
 Do not forget the theme.yml file (the only required file for a theme). Your theme will not be available in the admin panel otherwise. 
 
 h3. Theme functions
 
 All theme specific functions (if you need any) go to "CustomHelper":http://github.com/croogo/croogo/blob/master/views/helpers/custom.php. If your theme alias is @my_theme@, your CustomHelper should be placed in app/views/themed/@my_theme@/helpers/custom.php.
+
+h2. Fallback system
+
+It is absolutely fine if you do not want to create each and every view files for your theme. If app/views/themed/@my_theme@/users/add.ctp is not found, CakePHP will try to locate app/views/users/add.ctp.
+
+For theming, Croogo supports a few extra fallbacks for nodes, and whichever view file found first is rendered. Below are the lists for four actions of  NodesControlle supporting extra view fallbacks:
+
+h3. index
+
+* app/views/themed/@my_theme@/nodes/index_{type}.ctp: where {type} is the alias of your content type, for e.g. 'blog'
+* app/views/themed/@my_theme@/nodes/index.ctp
+* app/views/nodes/index.ctp
+
+h3. search
+
+* app/views/themed/@my_theme@/nodes/search_{type}.ctp
+* app/views/themed/@my_theme@/nodes/search.ctp
+* app/views/nodes/search.ctp
+
+h3. term
+
+* app/views/themed/@my_theme@/nodes/term_{id}.ctp: where {id} is Term ID
+* app/views/themed/@my_theme@/nodes/term_{type}.ctp
+* app/views/themed/@my_theme@/nodes/term.ctp
+* app/views/nodes/term.ctp
+
+h3. view
+
+* app/views/themed/@my_theme@/nodes/view_{id}.ctp: where {id} is Node ID
+* app/views/themed/@my_theme@/nodes/view_{type}.ctp
+* app/views/themed/@my_theme@/nodes/view.ctp
+* app/views/nodes/view.ctp
 
 h2. How to package a theme
 
