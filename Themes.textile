@@ -21,7 +21,7 @@ h2. Adding a new theme manually
 
 A theme is identified by it's unique alias. If you have your theme under the directory app/views/themed/@my_theme@, then your theme's alias is @my_theme@.
 
-A theme.xml file is also required. You can see a sample file here: "theme.xml":http://github.com/croogo/croogo/blob/master/webroot/theme.xml.
+A theme.yml file is also required. You can see a sample file here: "theme.yml":http://github.com/croogo/croogo/blob/master/webroot/theme.yml.
 
 h3. Structure
 
@@ -32,7 +32,7 @@ For example, you have a theme with alias @my_theme@. All your files should be pl
 ** helpers/
 *** custom.php
 ** webroot/
-*** theme.xml
+*** theme.yml
 *** css/
 **** theme.css
 *** js/
@@ -42,7 +42,7 @@ For example, you have a theme with alias @my_theme@. All your files should be pl
 
 It is absolutely fine if you do not want to create view files for your theme. If app/views/themed/@my_theme@/nodes/view.ctp is not found, CakePHP will try to locate app/views/nodes/view.ctp.
 
-Do not forget the theme.xml file (the only required file for a theme). Your theme will not be available in the admin panel otherwise. 
+Do not forget the theme.yml file (the only required file for a theme). Your theme will not be available in the admin panel otherwise. 
 
 h3. Theme functions
 
