@@ -11,6 +11,7 @@ h2. Blogs
 * "pseudocoder":http://pseudocoder.com: Matt Curry
 * "shift8":http://www.shift8creative.com: Tom Maiaroto
 * "totalrage.de":http://www.totalrage.de: RAGE GAME Blog
+* "frmdstryr":http://www.jairusmartin.com: Jairus Martin
 
 h2. Sites
 
