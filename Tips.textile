@@ -1,4 +1,4 @@
-h1.Tips
+h1. Tips
 
 h2. Make it faster
 
