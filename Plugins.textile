@@ -1,0 +1,91 @@
+From "book.cakephp.org":http://book.cakephp.org/view/114/Plugins: CakePHP allows you to set up a combination of controllers, models, and views and release them as a packaged application plugin that others can use in their CakePHP applications.
+
+You can find a list of plugins available for download "here":http://wiki.github.com/croogo/croogo/downloads.
+
+h2. How to use plugins
+
+h3. Upload the zip file
+* Log in to your admin panel
+* Go to @Extensions > Plugins@ page
+* Notice the "Upload" link on top. It will take you to a new page where you can upload the zip file.
+
+h3. Activate / Deactivate your plugin
+
+After uploading your plugin, you need to activate it.
+
+* From your admin panel, go to @Extensions > Hooks@ page
+* Clicking on cross/tick icon will activate or deactivate your plugin
+
+h2. How to develop plugins
+
+It is recommended that you know the basic principles of plugin development in cakephp. "Read more about it here":http://book.cakephp.org/view/114/Plugins.
+
+h3. Structure
+
+* app/plugins/my_plugin/
+** controllers/
+*** components/
+**** my_plugin_hook.php
+*** my_plugin_controller.php
+** models/
+** views/
+*** my_plugin/
+*** helpers/
+**** my_plugin_hook.php
+** vendors/
+*** css/
+*** img/
+*** js/
+** my_plugin_app_controller.php
+** my_plugin_app_model.php
+
+h2. Hooks
+
+Croogo supports extra callbacks for your plugins via hooks. They allow you to extend the application without having to modify the core files. A hook is either a Component or a Helper with suffix 'Hook'.
+
+h3. Naming Conventions
+
+For example, you have a plugin named MyPlugin, the hook files will be placed like this:
+
+* MyPluginHookComponent: /app/plugins/@my_plugin@/controllers/components/@my_plugin_hook.php@
+* MyPluginHookHelper: /app/plugins/@my_plugin@/views/helpers/@my_plugin_hook.php@
+
+Any component or helper file ending with '_hook.php' will be available for enabling/disabling in @Extensions > Hooks@ page.
+
+h2. Component hook (callbacks)
+
+Component hooks can be used when your plugin requires access to Controllers. See an example "here":http://github.com/croogo/croogo/blob/master/app/plugins/example/controllers/components/example_hook.php.
+
+* *onActivate*: Called after activating the hook from @Extensions > Hooks@ page.
+* *onDeactivate*: Called after deactivating the hook from @Extensions > Hooks@ page.
+
+The following callbacks will work once the hook has been activated:
+
+* *startup*: Called after the Controller::beforeFilter() and before the controller action
+* *beforeRender*: Called after the Controller::beforeRender(), after the view class is loaded, and before the Controller::render()
+* *shutdown*: Called after Controller::render() and before the output is printed to the browser.
+
+h2. Helper hook (callbacks)
+
+Helper hooks can be used when your plugin requires to change the layout or even the content of a node before it is rendered. See an example "here":http://github.com/croogo/croogo/blob/master/app/plugins/example/views/helpers/example_hook.php.
+
+* *onActivate*: Called after activating the hook from @Extensions > Hooks@ page.
+* *onDeactivate*: Called after deactivating the hook from @Extensions > Hooks@ page.
+
+The following callbacks will work once the hook has been activated:
+
+* *afterSetNode*: Called after LayoutHelper::setNode(). A good place to modify node content.
+* *beforeNodeInfo*: Called before LayoutHelper::nodeInfo().
+* *afterNodeInfo*: Called after LayoutHelper::nodeInfo().
+* *beforeNodeBody*: Called before LayoutHelper::nodeBody().
+* *afterNodeBody*: Called after LayoutHelper::nodeBody().
+* *beforeNodeMoreInfo*: Called before LayoutHelper::nodeMoreInfo().
+* *afterNodeMoreInfo*: Called after LayoutHelper::nodeMoreInfo()
+
+h2. How to package
+
+Create a zip archive of the plugin directory, in this case @app/plugins/my_plugin@. It can then later be uploaded from admin panel.
+
+h2. Example plugin
+
+You can find an example plugin in the repository. All hook/callback methods are documented: "http://github.com/croogo/croogo/tree/master/app/plugins/example/":http://github.com/fahad19/croogo/tree/master/app/plugins/example/.
