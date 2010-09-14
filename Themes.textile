@@ -21,7 +21,7 @@ h2. Adding a new theme manually
 
 A theme is identified by it's unique alias. If you have your theme under the directory app/views/themed/@my_theme@, then your theme's alias is @my_theme@.
 
-A theme.xml file is also required. You can see a sample file here: "theme.xml":http://github.com/croogo/croogo/blob/master/app/webroot/theme.xml.
+A theme.xml file is also required. You can see a sample file here: "theme.xml":http://github.com/croogo/croogo/blob/master/webroot/theme.xml.
 
 h3. Structure
 
@@ -46,7 +46,7 @@ Do not forget the theme.xml file (the only required file for a theme). Your them
 
 h3. Theme functions
 
-All theme specific functions (if you need any) go to "CustomHelper":http://github.com/croogo/croogo/blob/master/app/views/helpers/custom.php. If your theme alias is @my_theme@, your CustomHelper should be placed in app/views/themed/@my_theme@/helpers/custom.php.
+All theme specific functions (if you need any) go to "CustomHelper":http://github.com/croogo/croogo/blob/master/views/helpers/custom.php. If your theme alias is @my_theme@, your CustomHelper should be placed in app/views/themed/@my_theme@/helpers/custom.php.
 
 h2. How to package a theme
 
