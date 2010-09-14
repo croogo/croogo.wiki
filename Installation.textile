@@ -21,3 +21,7 @@ h3. Manual installation
 * You can access your admin panel at http://your-site.com/admin. Login details below:
 ** username: admin
 ** password: password 
+
+h2. Cloning from the repository
+
+Since CakePHP 1.3 is still in beta and under active development, it is not included in the repository. If you are cloning from the repository, you need to upload the 'cake' directory manually before installing.
