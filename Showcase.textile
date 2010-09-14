@@ -7,6 +7,7 @@ h2. Blogs
 * "jacmoe":http://jacmoe.dk: Jacob Moen
 * "jameslamiell":http://jameslamiell.com: James Lamiell
 * "pseudocoder":http://pseudocoder.com: Matt Curry
+* "shift8":http://www.shift8creative.com: Tom Maiaroto
 
 h2. Sites
 
