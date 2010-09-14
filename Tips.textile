@@ -1,0 +1,7 @@
+h1.Tips
+
+h2. Make it faster
+
+Since Croogo is still in beta, it is shipped with debug level enabled. You can disable it in "app/config/core.php":http://github.com/croogo/croogo/blob/master/config/core.php#LC37 to make it faster. Replace "line 37":http://github.com/croogo/croogo/blob/master/config/core.php#LC37 with this:
+
+@Configure::write('debug', 0);@
