@@ -10,6 +10,7 @@ h2. Blogs
 
 h2. Sites
 
+* "CakeBase":http://cakebase.net
 * "Custom Art Online":http://customartonline.com
 * "Fair Play 4 Africa":http://fairplayforafrica.org
 * "Pixelsaurus":http://pixelsaur.us
