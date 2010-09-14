@@ -1,3 +1,5 @@
+h1. Wiki has been moved to the main website. Visit "http://croogo.org/wiki":http://croogo.org/wiki for latest documentation.
+
 *Croogo* is a free, open source, content management system for PHP, released under "MIT License":http://github.com/croogo/croogo/blob/master/LICENSE.txt. It is powered by CakePHP MVC framework.
 
 h2. Getting started
