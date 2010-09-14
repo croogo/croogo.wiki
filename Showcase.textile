@@ -1,0 +1,15 @@
+Websites using Croogo (in alphabetical order).
+
+h2. Applications
+
+* "PlanbookEdu":http://planbookedu.com/blog
+
+h2. Blogs
+
+* "andrw":http://andrw.net: Andrew Weir
+* "fahad19":http://fahad19.com: Fahad Ibnay Heylaal
+* "pseudocoder":http://pseudocoder.com: Matt Curry
+
+h2. Sites
+
+* "pixelsaur.us":http://www.pixelsaur.us
