@@ -3,7 +3,7 @@ Websites using Croogo (in alphabetical order).
 h2. Blogs
 
 * "andrw":http://andrw.net: Andrew Weir
-* "calderonpale":http://calderonpale.com: Paulio Calderon
+* "calderonpale":http://calderonpale.com: Paulino Calderon
 * "fahad19":http://fahad19.com: Fahad Ibnay Heylaal
 * "jacmoe":http://jacmoe.dk: Jacob Moen
 * "jameslamiell":http://jameslamiell.com: James Lamiell
