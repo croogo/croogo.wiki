@@ -1,0 +1,11 @@
+Menus are collection of links. For example, the main menu that contains links for Home, About, and Contact.
+
+h2. Themes
+
+Themes come with predefined menus (can be found in "theme.xml":http://github.com/croogo/croogo/blob/master/app/webroot/theme.xml file). All menus with their links are then made available in views.
+
+Default theme requires 'main' and 'footer' menu.
+
+h2. Reverse routing
+
+For taking advantage of reverse routing in CakePHP, enter URLs for links like this: @controller:nodes/action:view/type:page/slug:my-page@
