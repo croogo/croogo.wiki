@@ -1,0 +1,33 @@
+h2. Content
+
+Croogo comes with a @Translate@ plugin. Activating it from @Extensions > Hooks@ page will allow you to translate your content in other languages.
+
+By default, it supports translations for Nodes, Blocks and Links. You can add more by editing @app/plugins/translate/controllers/components/translate_hook.php@ file.
+
+h3. Languages
+
+Before you can start translating your content, you need to let Croogo know about other languages. You can manage them from @Settings > Languages@ page.
+
+h3. How to view translated content from front-end
+
+Visit http://your-site.com/eng from your browser, where @eng@ is the locale for English.
+
+h2. Locales
+
+Locales are different from Languages in the sense that they are used by the application itself (not for user generated content). If you want to set a default language (or upload a new one) for your application, you can do it from @Extensions > Locales@ page.
+
+h3. How to upload
+
+You can upload locales from @Extensions > Locales@ page. Notice "Upload" button on top.
+
+h3. How to package
+
+For example, you want to create a new locale for Bengali language, for which the three lettered locale is 'ben'. The directory structure should look like this:
+
+* app/locale/@ben@/
+** LC_MESSAGES/
+*** default.po
+
+You are advised to copy the default.pot file found in app/locale/default.pot to app/locale/@ben@/LC_MESSAGES/default.po and modify.
+
+Now you can create a zip archive of app/locale/@ben@ directory and it can be uploaded from @Extensions > Locales@ page.
