@@ -1,0 +1,20 @@
+* "Version 1.2.1 Beta":http://croogo.googlecode.com/files/croogo-1.2.1.zip
+* "All previous versions on Google Code":http://code.google.com/p/croogo/downloads/list
+* "Latest source code from repository":http://github.com/fahad19/croogo/archives/master
+
+h2. Themes
+
+* "Simple":http://andrw.net/blog/new-croogo-for-download-theme-simple
+
+h2. Plugins
+* "Bye Wordpress":http://github.com/mcurry/bye_wordpress (shell only)
+* "Html Cache":http://github.com/mcurry/html_cache
+* "Sitemap":http://github.com/traedamatic/croogo_sitemap_plugin
+* "Social Bookmarks":http://fahad19.com/blog/social-bookmarks-plugin-for-croogo
+* "Tag Cloud":http://github.com/andruu/Croogo-Tagcloud-Plugin
+
+h2. Language packs
+
+* "Spanish":http://github.com/antonienko/croogo-spanish-translation/downloads
+
+See "localized":http://github.com/croogo/localized repository for more locales.
