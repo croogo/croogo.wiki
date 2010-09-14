@@ -88,4 +88,4 @@ Create a zip archive of the plugin directory, in this case @app/plugins/my_plugi
 
 h2. Example plugin
 
-You can find an example plugin in the repository. All hook/callback methods are documented: "http://github.com/croogo/croogo/tree/master/app/plugins/example/":http://github.com/fahad19/croogo/tree/master/app/plugins/example/.
+You can find an example plugin in the repository. All hook/callback methods are documented: "http://github.com/croogo/croogo/tree/master/app/plugins/example/":http://github.com/croogo/croogo/tree/master/app/plugins/example/.
