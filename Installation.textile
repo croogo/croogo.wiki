@@ -24,4 +24,4 @@ h3. Manual installation
 
 h2. Cloning from the repository
 
-Repository contains 'app' directory only. You need to upload CakePHP related files yourself.
+Repository contains 'app' directory only. You need to upload CakePHP 1.3 related files yourself.
