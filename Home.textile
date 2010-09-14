@@ -1,3 +1,26 @@
-This is a forked repository. Have a look at
-        "fahad19's croogo wiki":/fahad19/croogo
-        for more information.
+*Croogo* is a free, open source, content management system for PHP, released under "MIT License":http://github.com/croogo/croogo/blob/master/LICENSE.txt. It is powered by CakePHP MVC framework.
+
+h2. Getting started
+* "Features":http://wiki.github.com/croogo/croogo/features
+** "Demo":http://wiki.github.com/croogo/croogo/demo
+** "Screenshots":http://wiki.github.com/croogo/croogo/screenshots
+* "Download":http://wiki.github.com/croogo/croogo/downloads
+* "Installation":http://wiki.github.com/croogo/croogo/installation
+* "Showcase":http://wiki.github.com/croogo/croogo/showcase
+
+h2. Using Croogo
+* "Content":http://wiki.github.com/croogo/croogo/content
+** "Multilingual content":http://wiki.github.com/croogo/croogo/multilingual
+* "Blocks":http://wiki.github.com/croogo/croogo/blocks
+* "Menus":http://wiki.github.com/croogo/croogo/menus
+
+h2. Extending Croogo
+* "Themes":http://wiki.github.com/croogo/croogo/themes
+* "Plugins":http://wiki.github.com/croogo/croogo/plugins
+
+h2. Links
+* "Official website":http://www.croogo.org
+* "Issue Tracker":http://croogo.lighthouseapp.com
+* "CakePHP framework":http://www.cakephp.org
+* "Developer's blog":http://fahad19.com
+* "Google Group":http://groups.google.com/group/croogo
