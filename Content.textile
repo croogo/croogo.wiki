@@ -33,13 +33,6 @@ You can control meta tags for your nodes using custom fields. Use these keys:
 * @meta_keywords@: for keywords
 * @meta_description@: for description
 
-h3. Custom view, layout or theme for nodes
-
-You can take control of rendering node views by using these custom field keys:
-* @view@: for view template
-* @layout@: for layout
-* @theme@: for theme
-
 h2. Parameters for content types
 
 When you add or edit content types, you will notice a 'Params' field where you can enter parameters in this format:
