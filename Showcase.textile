@@ -2,6 +2,7 @@ Websites using Croogo (in alphabetical order).
 
 h2. Blogs
 
+* "42Pixels":http://www.42pixels.com: Jeremy Harris
 * "andrw":http://andrw.net: Andrew Weir
 * "calderonpale":http://calderonpale.com: Paulino Calderon
 * "fahad19":http://fahad19.com: Fahad Ibnay Heylaal
@@ -13,10 +14,16 @@ h2. Blogs
 h2. Sites
 
 * "African Art Institute":http://www.afai.org.za
+* "Banff International Research Station":http://birs.ca
 * "CakeBase":http://cakebase.net
 * "Custom Art Online":http://customartonline.com
+* "Evoluted Conzept":http://www.evoluted.de
 * "Fair Play 4 Africa":http://fairplayforafrica.org
-* "Joanne Moloney Photography":http://joannemoloneyphotography.com.au
+* "Joanne Moloney Photography":http://joannemoloney.com.au
+* "Lions eSportClub":http://lionsek.com
 * "Pixelsaurus":http://pixelsaur.us
+* "PHP Matsuri":http://2010.phpmatsuri.net
 * "PlanbookEdu":http://planbookedu.com/blog
 * "Presidency University":http://sims.presidency.edu.bd
+* "Sacema":http://www.sacema.com
+* "Sumavanka":http://sumavanka.nl
