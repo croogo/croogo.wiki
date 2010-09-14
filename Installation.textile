@@ -1,0 +1,23 @@
+h2. Requirements
+
+* Apache with mod_rewrite
+* PHP 5.2 or higher [PHP memory requirement: 32 MB (See the Increase PHP memory limit page in the Troubleshooting FAQ for additional information on modifying the PHP memory limit.)]
+* MySQL 4.1 or higher
+
+h2. Instructions
+
+h3. Web based installer
+
+* Extract the archive. Upload the content to your server.
+* visit http://your-site.com/ from your browser and follow the instructions 
+
+h3. Manual installation
+
+* Extract the archive. Upload the content to your server.
+* Create a new MySQL database ('utf8_unicode_ci' collation), and use these two SQL dump files in given order:
+**  /app/config/sql/croogo.sql
+**  /app/config/sql/croogo_data.sql 
+* Rename /app/config/database.php.default to database.php and edit the details.
+* You can access your admin panel at http://your-site.com/admin. Login details below:
+** username: admin
+** password: password 
