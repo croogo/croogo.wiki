@@ -1,0 +1,43 @@
+Blocks are what you see in the sidebar ('right' region in default theme) as boxes. They belong to a particular region.
+
+h2. Themes
+
+Themes come with predefined regions (can be found in "theme.xml":http://github.com/croogo/croogo/blob/master/app/webroot/theme.xml file). All blocks for those regions are then made available in views.
+
+Default theme supports only 'right' region.
+
+h2. Elements
+
+All blocks are rendered via block.ctp element (found in app/views/elements/block.ctp). You can use your own element too for your blocks by editing 'element' field when adding a block.
+
+Tip: If it is a plugin element, enter 'plugin_name.element_name'.
+
+h2. How to display a THIS and THAT in a block?
+
+You are able to show an element, menu, vocabulary (list of terms), or a list of nodes by entering specially formatted text in your block's body.
+
+h3. Element
+
+For an element with file name ‘my_element.ctp’: 
+@[element:my_element]@ or @[e:my_element]@. 
+
+Passing variables to your element: 
+@[element:my_element myVar="value here" anotherVar="value here"]@
+
+For plugin elements: 
+@[element:my_element plugin="my_plugin"]@
+
+h3. Menu
+
+For a Menu with alias 'main':
+ @[menu:main]@ or @[m:main]@
+
+h3. Vocabulary
+
+For a Vocabulary with alias 'categories': 
+@[vocabulary:categories]@ or @[v:categories]@
+
+h3. Nodes
+
+For example, you want to show a list of 5 most recent blog posts as a block: 
+@[node:recent_posts conditions="Node.type:blog" order="Node.id DESC" limit="5"]@
