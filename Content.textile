@@ -35,12 +35,11 @@ You can control meta tags for your nodes using custom fields. Use these keys:
 
 h2. Parameters for content types
 
-When you add or edit content types, you will notice a 'Params' field where you can enter parameters in this format:
+When you add or edit content types, you will notice a 'Params' field where you can enter parameters. It is expected that one parameter is entered per line with a key/value pair using equal sign as a separator. Example below:
 
-@my_param_key=value_here@
-@another_key=another_value@
-
-It is expected that one parameter is entered per line with a key/value pair using equal sign as a separator.
+pre.. 
+my_param_key=value_here
+another_key=another_value
 
 h3. Supported parameter keys for content types
 
