@@ -1,6 +1,6 @@
 * "Version 1.2.1 Beta":http://croogo.googlecode.com/files/croogo-1.2.1.zip
 * "All previous versions on Google Code":http://code.google.com/p/croogo/downloads/list
-* "Latest source code from repository":http://github.com/fahad19/croogo/archives/master
+* "Latest source code from repository":http://github.com/croogo/croogo/archives/master
 
 h2. Themes
 
