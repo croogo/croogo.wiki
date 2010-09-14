@@ -17,4 +17,4 @@ h2. Language packs
 
 * "Spanish":http://github.com/antonienko/croogo-spanish-translation/downloads
 
-See "localized":http://github.com/croogo/localized repository for more locales.
+See "locale":http://github.com/croogo/locale repository for more locales.
