@@ -10,6 +10,7 @@ h2. Blogs
 * "jameslamiell":http://jameslamiell.com: James Lamiell
 * "pseudocoder":http://pseudocoder.com: Matt Curry
 * "shift8":http://www.shift8creative.com: Tom Maiaroto
+* "totalrage.de":http://www.totalrage.de: RAGE GAME Blog
 
 h2. Sites
 
