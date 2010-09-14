@@ -19,26 +19,26 @@ h3. Activate
 
 h2. Adding a new theme manually
 
-A theme is identified by a unique alias. If you have your theme under the directory app/webroot/themed/@my_theme@, then your theme's alias is @my_theme@.
+A theme is identified by it's unique alias. If you have your theme under the directory app/views/themed/@my_theme@, then your theme's alias is @my_theme@.
 
 A theme.xml file is also required. You can see a sample file here: "theme.xml":http://github.com/croogo/croogo/blob/master/app/webroot/theme.xml.
 
 h3. Structure
 
-For example, you have a theme with alias @my_theme@. All your files should be placed under these two directories:
+For example, you have a theme with alias @my_theme@. All your files should be placed like this:
 * app/views/themed/@my_theme@/
 ** layouts/
 *** default.ctp
 ** helpers/
 *** custom.php
-* app/webroot/themed/@my_theme@/
-** theme.xml
-** css/
-*** theme.css
-** js/
-*** theme.js
-** img/
-*** screenshot.png
+** webroot/
+*** theme.xml
+*** css/
+**** theme.css
+*** js/
+**** theme.js
+*** img/
+**** screenshot.png
 
 It is absolutely fine if you do not want to create view files for your theme. If app/views/themed/@my_theme@/nodes/view.ctp is not found, CakePHP will try to locate app/views/nodes/view.ctp.
 
@@ -50,4 +50,4 @@ All theme specific functions (if you need any) go to "CustomHelper":http://githu
 
 h2. How to package a theme
 
-Create a zip archive of the @app@ directory only with theme related files (see the directory structure above). It can then later be uploaded from admin panel.
+Create a zip archive of the theme directory app/views/themed/@my_theme@. It can then later be uploaded from admin panel.
