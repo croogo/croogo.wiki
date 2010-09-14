@@ -54,7 +54,7 @@ Any component or helper file ending with '_hook.php' will be available for enabl
 
 h2. Component hook (callbacks)
 
-Component hooks can be used when your plugin requires access to Controllers. See an example "here":http://github.com/croogo/croogo/blob/master/app/plugins/example/controllers/components/example_hook.php.
+Component hooks can be used when your plugin requires access to Controllers. See an example "here":http://github.com/croogo/croogo/blob/master/plugins/example/controllers/components/example_hook.php.
 
 * *onActivate*: Called after activating the hook from @Extensions > Hooks@ page.
 * *onDeactivate*: Called after deactivating the hook from @Extensions > Hooks@ page.
@@ -67,7 +67,7 @@ The following callbacks will work once the hook has been activated:
 
 h2. Helper hook (callbacks)
 
-Helper hooks can be used when your plugin requires to change the layout or even the content of a node before it is rendered. See an example "here":http://github.com/croogo/croogo/blob/master/app/plugins/example/views/helpers/example_hook.php.
+Helper hooks can be used when your plugin requires to change the layout or even the content of a node before it is rendered. See an example "here":http://github.com/croogo/croogo/blob/master/plugins/example/views/helpers/example_hook.php.
 
 * *onActivate*: Called after activating the hook from @Extensions > Hooks@ page.
 * *onDeactivate*: Called after deactivating the hook from @Extensions > Hooks@ page.
@@ -88,4 +88,4 @@ Create a zip archive of the plugin directory, in this case @app/plugins/my_plugi
 
 h2. Example plugin
 
-You can find an example plugin in the repository. All hook/callback methods are documented: "http://github.com/croogo/croogo/tree/master/app/plugins/example/":http://github.com/croogo/croogo/tree/master/app/plugins/example/.
+You can find an example plugin in the repository. All hook/callback methods are documented: "http://github.com/croogo/croogo/tree/master/plugins/example/":http://github.com/croogo/croogo/tree/master/plugins/example/.
