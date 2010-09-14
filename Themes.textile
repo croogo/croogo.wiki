@@ -53,7 +53,7 @@ h2. Fallback system
 
 It is absolutely fine if you do not want to create each and every view files for your theme. If app/views/themed/@my_theme@/users/add.ctp is not found, CakePHP will try to locate app/views/users/add.ctp.
 
-For theming, Croogo supports a few extra fallbacks for nodes, and whichever view file found first is rendered. Below are the lists for four actions of  NodesControlle supporting extra view fallbacks:
+For theming, Croogo supports a few extra fallbacks for nodes, and whichever view file found first is rendered. Below are the lists of four actions of NodesController supporting extra view fallbacks:
 
 h3. index
 
