@@ -15,17 +15,23 @@ h2. Blogs
 
 h2. Sites
 
+* "7Degrees University":http://7degrees.org
 * "African Art Institute":http://www.afai.org.za
+* "Alabama House of Horrors":http://alabamahouseofhorrors.com
 * "Banff International Research Station":http://birs.ca
+* "Bloom Women's Conference":http://bloom.mcin.org
 * "CakeBase":http://cakebase.net
 * "Custom Art Online":http://customartonline.com
 * "Evoluted Conzept":http://www.evoluted.de
 * "Fair Play 4 Africa":http://fairplayforafrica.org
 * "Joanne Moloney Photography":http://joannemoloney.com.au
 * "Lions eSportClub":http://lionsek.com
+* "Master's Commission USA":http://masterscommissionusa.com
+* "Master's Commission International Conference":http://conference.mcin.org
 * "Pixelsaurus":http://pixelsaur.us
 * "PHP Matsuri":http://2010.phpmatsuri.net
 * "PlanbookEdu":http://planbookedu.com/blog
 * "Presidency University":http://sims.presidency.edu.bd
+* "Relevant Life Church":http://relevantlife.com
 * "Sacema":http://www.sacema.com
 * "Sumavanka":http://sumavanka.nl
