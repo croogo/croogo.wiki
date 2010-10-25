@@ -26,8 +26,8 @@ h2. Sites
 * "Fair Play 4 Africa":http://fairplayforafrica.org
 * "Joanne Moloney Photography":http://joannemoloney.com.au
 * "Lions eSportClub":http://lionsek.com
-* "Master's Commission USA":http://masterscommissionusa.com
 * "Master's Commission International Conference":http://conference.mcin.org
+* "Master's Commission USA":http://masterscommissionusa.com
 * "Pixelsaurus":http://pixelsaur.us
 * "PHP Matsuri":http://2010.phpmatsuri.net
 * "PlanbookEdu":http://planbookedu.com/blog
