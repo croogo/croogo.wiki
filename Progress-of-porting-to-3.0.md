@@ -6,8 +6,9 @@
 
 | Name        | Status           | Description  |
 | ------------- |:-------------:| -----:|
-| AkismetComponent      | - [x] Ported | $1600 |
-| BaseApiComponent      | [ ] Ported      |   $12 |
-| zebra stripes | are neat      |    $1 |
+AkismetComponent | To-do | $1600
+BaseApiComponent | To-do |   $12
+BulkProcessComponent | To-do |    $1
+BulkProcessComponent | To-do |    $1
 
 ### Behaviors
