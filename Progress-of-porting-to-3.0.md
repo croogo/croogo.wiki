@@ -4,7 +4,7 @@
 
 Name        | Status           | Description | To-do
 | ------------- |:-------------:| -----:| -----:
-[Core] | To-do | The Croogo core | Components, behaviors
+[Core](#core) | To-do | The Croogo core | Components, behaviors
 Settings | To-do | The Croogo settings plugin | Components, behaviors
 
 ## Core
