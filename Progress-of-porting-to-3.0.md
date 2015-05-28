@@ -12,7 +12,7 @@ Settings | To-do | The Croogo settings plugin | Components, behaviors
 ### Components
 
 Name | Status | Description
-- | :-: | -:
+--- | :---: | ---:
 AkismetComponent | To-do | $1600
 BaseApiComponent | To-do | $12
 BulkProcessComponent | To-do | $1
