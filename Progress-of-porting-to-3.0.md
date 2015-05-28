@@ -12,7 +12,7 @@ Settings | To-do | The Croogo settings plugin | Components, behaviors
 Name | Status | Description
 --- | :---: | ---:
 Controllers | None | 
-Tables | Nones= | 
+Tables | None | 
 Components | To-do | 
 Behaviors | To-do | 
 
