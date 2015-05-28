@@ -13,10 +13,10 @@ Settings | To-do | The Croogo settings plugin | Components, behaviors
 
 Name | Status | Description
 --- | :---: | ---:
-AkismetComponent | To-do | $1600
-BaseApiComponent | To-do | $12
-BulkProcessComponent | To-do | $1
-CroogoComponent | To-do | $1
-RecaptchaComponent | To-do | $1
+AkismetComponent | To-do | 
+BaseApiComponent | To-do | 
+BulkProcessComponent | To-do | 
+CroogoComponent | To-do | 
+RecaptchaComponent | To-do | 
 
 ### Behaviors
