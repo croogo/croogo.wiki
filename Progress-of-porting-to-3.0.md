@@ -3,7 +3,7 @@
 ## Plugins
 
 Name        | Status           | Description | To-do
-| ------------- |:-------------:| -----:|
+| ------------- |:-------------:| -----:| -----:
 Core | To-do | $1600 | Components, behaviors
 BaseApiComponent | To-do | $12
 BulkProcessComponent | To-do | $1
