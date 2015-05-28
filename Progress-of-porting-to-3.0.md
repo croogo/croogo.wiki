@@ -9,6 +9,13 @@ Settings | To-do | The Croogo settings plugin | Components, behaviors
 
 ## Core
 
+Name | Status | Description
+--- | :---: | ---:
+Controllers | None | 
+Tables | Nones | 
+Components | To-do | 
+Behaviors | To-do | 
+
 ### Components
 
 Name | Status | Description
