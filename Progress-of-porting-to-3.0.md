@@ -1,13 +1,11 @@
-# Progress of porting to 3.0
-
-## Plugins
+# Plugins
 
 Name        | Status           | Description | To-do
 | ------------- |:-------------:| -----:| -----:
 [Core](#core) | To-do | The Croogo core | Components, behaviors
 Settings | To-do | The Croogo settings plugin | Components, behaviors
 
-## Core
+# Core
 
 Name | Status | Description
 --- | :---: | ---:
@@ -16,7 +14,7 @@ Tables | None |
 Components | To-do | 
 Behaviors | To-do | 
 
-### Components
+## Components
 
 Name | Status | Description
 --- | :---: | ---:
@@ -26,7 +24,7 @@ BulkProcessComponent | To-do |
 CroogoComponent | To-do | 
 RecaptchaComponent | To-do | 
 
-### Behaviors
+## Behaviors
 
 Name | Status | Description
 --- | :---: | ---:
@@ -42,16 +40,16 @@ PublishableBehavior | To-do |
 TrackableBehavior | To-do | 
 UrlBehavior | To-do | 
 
-## Menus
+# Menus
 
-### Controllers
+## Controllers
 
 Name | Status | Description
 --- | :---: | ---:
 MenusController | To-do | 
 LinksController | To-do | 
 
-### Tables
+## Tables
 
 Name | Status | Description
 --- | :---: | ---:
